@@ -1,0 +1,2 @@
+# teknika
+baba
